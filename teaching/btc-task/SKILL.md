@@ -1,6 +1,6 @@
 ---
 name: btc-task
-description: Given a mathematics topic, produces a lesson idea in the style of Building Thinking Classrooms in Mathematics by Peter Liljedahl: creates the hook and the sequence of thin-sliced tasks.
+description: Given a mathematics topic, produces a lesson idea in the style of Building Thinking Classrooms in Mathematics by Peter Liljedahl. Creates the hook and the sequence of thin-sliced tasks.
 disable-model-invocation: true
 ---
 
