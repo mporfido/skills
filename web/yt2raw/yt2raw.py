@@ -3,7 +3,7 @@
 yt2raw.py — scarica il transcript di un video YouTube e lo scrive come fonte in raw/.
 
 Uso:
-    python tools/yt2raw.py <URL> [--lang it,en] [--out raw]
+    python .claude/skills/yt2raw/yt2raw.py <URL> [--lang it,en] [--out raw]
 
 Richiede: yt-dlp nel PATH. Nessuna dipendenza Python esterna.
 
